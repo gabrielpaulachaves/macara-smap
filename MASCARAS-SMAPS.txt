@@ -1,0 +1,482 @@
+      ****MASCARAS SMAP*****
+	  
+	**LENTIDAO**  
+	
+Cliente reclama da Lentidão de acesso a Internet. 
+A dificuldade ocorre em Local Específico?
+Preencha os Dados abaixo: 
+Nome do contato para realização de testes: 
+Endereço da falha - Rua/Av/Trav:  
+Coordenadas Geográficas: 
+Data início do problema: 
+Dificuldade ocorre em local fechado (dentro da casa) ou externo (rua, parque): 
+Informar mensagem de erro (voz ou texto): 
+Data e Hora dos testes realizados no local de reclamação: 
+Encontra-se no local?: sim
+Selecione as redes em que os testes foram realizados:   2G ( )  3G  ( )  4G  ( )
+Foi testado o chip em outro aparelho? (  )Não (  )Sim. Qual o resultado do teste?
+QOS : 
+ICCDI:  
+IMSI:
+MSISDN:
+Resultado do teste de velocidade de navegação:
+Marca e o modelo do aparelho que apresenta lentidão:
+Informações adicionais que achar necessário:
+
+	** NÃO CONECTA**
+	
+Cliente reclama que não esta conseguindo acessar a Internet. 
+A dificuldade ocorre em Local Específico?
+Preencha os Dados abaixo: 
+Nome do contato para realização de testes: 
+Endereço da falha - Rua/Av/Trav:  
+Nº: 
+Complemento (andar, bloco...): 
+Bairro: 
+Cidade: 
+Estado:
+CEP: 
+Ponto de referência:
+Coordenadas Geográficas: 
+Data início do problema: 
+Dificuldade ocorre em local fechado (dentro da casa) ou externo (rua, parque): 
+Informar mensagem de erro (voz ou texto): 
+Data e Hora dos testes realizados no local de reclamação: 
+Encontra-se no local?:
+Selecione as redes em que os testes foram realizados:   2G (   )  3G  (  )  4G  (   )
+Foi testado o chip em outro aparelho? (  )Não (  )Sim. Qual o resultado do teste?
+QOS : 
+ICCDI:  
+IMSI:
+Marca e modelo do aparelho: 
+Informações adicionais que achar necessário:
+
+   **SMS - NÃO ENVIA E NAO RECEBE **
+   
+Cliente reclama que não esta conseguindo enviar e receber SMS. (TELECALL)
+A dificuldade ocorre em Local Específico?
+Preencha os Dados abaixo: 
+Nome do contato para realização de testes: 
+Endereço da falha - Rua/Av/Trav:  
+Nº: 
+Complemento (andar, bloco...): 
+Bairro: 
+Cidade: 
+Estado:
+CEP: 
+Ponto de referência:
+Coordenadas Geográficas: 
+Data início do problema: 
+Saldo/ Franquia:
+Dificuldade ocorre em local fechado (dentro da casa) ou externo (rua, parque): 
+Informar mensagem de erro (voz ou texto): 
+Data e Hora dos testes realizados no local de reclamação: 
+Encontra-se no local?:
+Selecione as redes em que os testes foram realizados:   2G (   )  3G  (  )  4G  (   )
+Foi testado o chip em outro aparelho? (  )Não (  )Sim. Qual o resultado do teste?
+Marca e Modelo do aparelho:
+IMSI:
+ICCID:
+Há outra linha com a mesma dificuldade na localidade reclamada? 
+Informações adicionais que achar necessário:
+
+	**NÃO ORIGINA - PARA QUALQUER NUMERO**
+	
+Cliente reclama que não esta conseguindo originar ligações para qualquer número. (TELECALL)
+A dificuldade ocorre em Local Específico?
+Preencha os Dados abaixo: 
+Nome do contato para realização de testes: 
+Endereço da falha - Rua/Av/Trav:  
+Nº: 
+Complemento (andar, bloco...): 
+Bairro: 
+Cidade: 
+Estado:
+CEP: 
+Ponto de referência:
+Coordenadas Geográficas: 
+Data início do problema: 
+Saldo/ Franquia:
+Dificuldade ocorre em local fechado (dentro da casa) ou externo (rua, parque): 
+Informar mensagem de erro (voz ou texto): 
+Data e Hora dos testes realizados no local de reclamação: 
+Encontra-se no local?:
+Selecione as redes em que os testes foram realizados:   2G (   )  3G  (  )  4G  (   )
+Foi testado o chip em outro aparelho? (  )Não (  )Sim. Qual o resultado do teste?
+Há outra linha com a mesma dificuldade na localidade reclamada?
+Marca e Modelo do aparelho:
+IMSI:
+ICCID: 
+Informações adicionais que achar necessário:
+
+		** NÃO ORIGINA - DDI**
+		
+Cliente reclama que não esta conseguindo originar ligações DDI. (TELECALL)
+A dificuldade ocorre em Local Específico?
+Preencha os Dados abaixo: 
+Nome do contato para realização de testes: 
+Endereço da falha - Rua/Av/Trav:  
+Nº: 
+Complemento (andar, bloco...): 
+Bairro: 
+Cidade: 
+Estado:
+CEP: 
+Ponto de referência:
+Coordenadas Geográficas: 
+Data início do problema: 
+Saldo/ Franquia:
+Números de exemplos que não Origina DDI: 
+Dificuldade ocorre em local fechado (dentro da casa) ou externo (rua, parque): 
+Informar mensagem de erro (voz ou texto): 
+Data e Hora dos testes realizados no local de reclamação: 
+Encontra-se no local?:
+Selecione as redes em que os testes foram realizados:   2G (   )  3G  (  )  4G  (   )
+Foi testado o chip em outro aparelho? (  )Não (  )Sim. Qual o resultado do teste?
+Há outra linha com a mesma dificuldade na localidade reclamada? 
+Marca e Modelo do aparelho:
+IMSI:
+ICCID:
+Informações adicionais que achar necessário:
+
+			**NÃO ORIGINA - NUMERO ESPECIFICO**
+			
+Cliente reclama que não esta conseguindo originar ligações para  número específico. (TELECALL)
+A dificuldade ocorre em Local Específico?
+Preencha os Dados abaixo: 
+Nome do contato para realização de testes: 
+Endereço da falha - Rua/Av/Trav:  
+Nº: 
+Complemento (andar, bloco...): 
+Bairro: 
+Cidade: 
+Estado:
+CEP: 
+Ponto de referência:
+Coordenadas Geográficas: 
+Data início do problema: 
+Saldo/ Franquia:
+Números de Exemplos que não Origina: 
+Dificuldade ocorre em local fechado (dentro da casa) ou externo (rua, parque): 
+Informar mensagem de erro (voz ou texto): 
+Data e Hora dos testes realizados no local de reclamação: 
+Encontra-se no local?:
+Selecione as redes em que os testes foram realizados:   2G (   )  3G  (  )  4G  (   )
+Foi testado o chip em outro aparelho? (  )Não (  )Sim. Qual o resultado do teste?
+Há outra linha com a mesma dificuldade na localidade reclamada? 
+Marca e Modelo do aparelho:
+IMSI:
+ICCID:
+Informações adicionais que achar necessário:
+
+				**NAO ORIGINA - DDD**
+				
+Cliente reclama que não esta conseguindo originar ligações DDD. (TELECALL)
+A dificuldade ocorre em Local Específico?
+Preencha os Dados abaixo: 
+Nome do contato para realização de testes: 
+Endereço da falha - Rua/Av/Trav:  
+Nº: 
+Complemento (andar, bloco...): 
+Bairro: 
+Cidade: 
+Estado:
+CEP: 
+Ponto de referência:
+Coordenadas Geográficas: 
+Data início do problema: 
+Saldo/ Franquia:
+Números de exemplos que não Origina DDD: 
+Dificuldade ocorre em local fechado (dentro da casa) ou externo (rua, parque): 
+Informar mensagem de erro (voz ou texto): 
+Data e Hora dos testes realizados no local de reclamação: 
+Encontra-se no local?:
+Selecione as redes em que os testes foram realizados:   2G (   )  3G  (  )  4G  (   )
+Foi testado o chip em outro aparelho? (  )Não (  )Sim. Qual o resultado do teste?
+Há outra linha com a mesma dificuldade na localidade reclamada? 
+Marca e Modelo do aparelho:
+IMSI:
+ICCID:
+Informações adicionais que achar necessário:
+
+					**NÃO ORIGINA - NUMERO ESPECIAL**
+					
+Cliente reclama que não esta conseguindo originar ligações para  número especiais. (TELECALL)
+A dificuldade ocorre em Local Específico?
+Preencha os Dados abaixo: 
+Nome do contato para realização de testes: 
+Endereço da falha - Rua/Av/Trav:  
+Nº: 
+Complemento (andar, bloco...): 
+Bairro: 
+Cidade: 
+Estado:
+CEP: 
+Ponto de referência:
+Coordenadas Geográficas: 
+Data início do problema: 
+Saldo/ Franquia:
+Números de Exemplos que não Origina: 
+Dificuldade ocorre em local fechado (dentro da casa) ou externo (rua, parque): 
+Informar mensagem de erro (voz ou texto): 
+Data e Hora dos testes realizados no local de reclamação: 
+Encontra-se no local?:
+Selecione as redes em que os testes foram realizados:   2G (   )  3G  (  )  4G  (   )
+Foi testado o chip em outro aparelho? (  )Não (  )Sim. Qual o resultado do teste?
+Há outra linha com a mesma dificuldade na localidade reclamada? 
+Marca e Modelo do aparelho:
+IMSI:
+ICCID:
+Informações adicionais que achar necessário:
+
+		
+		**NÃO RECEBE - QUALQUER NUMERO**
+		
+Cliente reclama que não esta conseguindo receber ligações de qualquer número. (TELECALL)
+A dificuldade ocorre em Local Específico?
+Preencha os Dados abaixo: 
+Nome do contato para realização de testes: 
+Endereço da falha - Rua/Av/Trav:  
+Nº: 
+Complemento (andar, bloco...): 
+Bairro: 
+Cidade: 
+Estado:
+CEP: 
+Ponto de referência:
+Coordenadas Geográficas: 
+Número de Exemplo que não consegue receber: 
+Data início do problema: 
+Saldo/ Franquia:
+Dificuldade ocorre em local fechado (dentro da casa) ou externo (rua, parque): 
+Informar mensagem de erro (voz ou texto): 
+Data e Hora dos testes realizados no local de reclamação: 
+Encontra-se no local?:
+Selecione as redes em que os testes foram realizados:   2G (   )  3G  (  )  4G  (   )
+Foi testado o chip em outro aparelho? (  )Não (  )Sim. Qual o resultado do teste?
+Há outra linha com a mesma dificuldade na localidade reclamada? 
+Informações adicionais que achar necessário:
+
+			**NÃO RECEBE - NUMERO ESPECIFICO**
+			
+Cliente reclama que não esta conseguindo receber ligações de número Específico. (TELECALL)
+A dificuldade ocorre em Local Específico?
+Preencha os Dados abaixo: 
+Nome do contato para realização de testes: 
+Endereço da falha - Rua/Av/Trav:  
+Nº: 
+Complemento (andar, bloco...): 
+Bairro: 
+Cidade: 
+Estado:
+CEP: 
+Ponto de referência:
+Coordenadas Geográficas: 
+Número de Exemplo que não consegue receber: 
+Data início do problema: 
+Saldo/ Franquia:
+Dificuldade ocorre em local fechado (dentro da casa) ou externo (rua, parque): 
+Informar mensagem de erro (voz ou texto): 
+Data e Hora dos testes realizados no local de reclamação: 
+Encontra-se no local?:
+Selecione as redes em que os testes foram realizados:   2G (   )  3G  (  )  4G  (   )
+Foi testado o chip em outro aparelho? (  )Não (  )Sim. Qual o resultado do teste?
+Há outra linha com a mesma dificuldade na localidade reclamada? 
+Informações adicionais que achar necessário:
+
+				**NÃO RECEBE - LIGAÇÃO A COBRAR**
+				
+Cliente reclama que não esta conseguindo receber ligações à cobrar. (TELECALL)
+A dificuldade ocorre em Local Específico?
+Preencha os Dados abaixo: 
+Nome do contato para realização de testes: 
+Endereço da falha - Rua/Av/Trav:  
+Nº: 
+Complemento (andar, bloco...): 
+Bairro: 
+Cidade: 
+Estado:
+CEP: 
+Ponto de referência:
+Coordenadas Geográficas: 
+Número de Exemplo que não consegue receber: 
+Data início do problema: 
+Saldo/ Franquia:
+Dificuldade ocorre em local fechado (dentro da casa) ou externo (rua, parque): 
+Informar mensagem de erro (voz ou texto): 
+Data e Hora dos testes realizados no local de reclamação: 
+Encontra-se no local?:
+Selecione as redes em que os testes foram realizados:   2G (   )  3G  (  )  4G  (   )
+Foi testado o chip em outro aparelho? (  )Não (  )Sim. Qual o resultado do teste?
+Há outra linha com a mesma dificuldade na localidade reclamada? 
+Informações adicionais que achar necessário:
+
+
+				**NÃO ORIGINA E NÃO RECEBE**
+				
+Cliente reclama que não esta conseguindo orignar e receber ligações (TELECALL)
+A dificuldade ocorre em Local Específico?
+Preencha os Dados abaixo: 
+Nome do contato para realização de testes: 
+Endereço da falha - Rua/Av/Trav:  
+Nº: 
+Complemento (andar, bloco...): 
+Bairro: 
+Cidade: 
+Estado:
+CEP: 
+Ponto de referência:
+Coordenadas Geográficas: 
+Data início do problema: 
+Dificuldade ocorre em local fechado (dentro da casa) ou externo (rua, parque): 
+Informar mensagem de erro (voz ou texto): 
+Data e Hora dos testes realizados no local de reclamação: 
+Encontra-se no local?:
+Selecione as redes em que os testes foram realizados:   2G (   )  3G  (  )  4G  (   )
+Foi testado o chip em outro aparelho? (  )Não (  )Sim. Qual o resultado do teste?
+Há outra linha com a mesma dificuldade na localidade reclamada? 
+Marca e Modelo do aparelho:
+IMSI:
+ICCID:
+Informações adicionais que achar necessário:
+
+					
+			**QUALIDADE DA CHAMADA - ECO**
+
+Cliente reclama de Eco nas ligações. 
+A dificuldade ocorre em Local Específico?
+Preencha os Dados abaixo: 
+Nome do contato para realização de testes: 
+Endereço da falha - Rua/Av/Trav:  
+Nº: 
+Complemento (andar, bloco...): 
+Bairro: 
+Cidade: 
+Estado:
+CEP: 
+Ponto de referência:
+Coordenadas Geográficas: 
+Data início do problema: 
+Dificuldade ocorre em local fechado (dentro da casa) ou externo (rua, parque): 
+Informar mensagem de erro (voz ou texto): 
+Data e Hora dos testes realizados no local de reclamação: 
+Encontra-se no local?:
+Selecione as redes em que os testes foram realizados:   2G (   )  3G  (  )  4G  (   )
+Foi testado o chip em outro aparelho? (  )Não (  )Sim. Qual o resultado do teste?
+Há outra linha com a mesma dificuldade na localidade reclamada? 
+Marca e Modelo do aparelho:
+IMSI:
+ICCID:
+Informações adicionais que achar necessário:
+
+	**QUALIDADE DA CHAMADA - LINHA CRUZADA**
+
+Cliente reclama de Linha Cruzada nas ligações.
+A dificuldade ocorre em Local Específico?
+Preencha os Dados abaixo: 
+Nome do contato para realização de testes: 
+Endereço da falha - Rua/Av/Trav:  
+Nº: 
+Complemento (andar, bloco...): 
+Bairro: 
+Cidade: 
+Estado:
+CEP: 
+Ponto de referência:
+Coordenadas Geográficas: 
+Data início do problema: 
+Dificuldade ocorre em local fechado (dentro da casa) ou externo (rua, parque): 
+Informar mensagem de erro (voz ou texto): 
+Data e Hora dos testes realizados no local de reclamação: 
+Encontra-se no local?:
+Selecione as redes em que os testes foram realizados:   2G (   )  3G  (  )  4G  (   )
+Foi testado o chip em outro aparelho? (  )Não (  )Sim. Qual o resultado do teste?
+Há outra linha com a mesma dificuldade na localidade reclamada? 
+Marca e Modelo do aparelho:
+IMSI:
+ICCID:
+Informações adicionais que achar necessário:	
+
+	**QUALIDADE DE CHAMADA - OSCILAÇÃO/QUEDAS**
+	
+Cliente reclama de Oscilação / Quedas / 
+A dificuldade ocorre em Local Específico?
+Preencha os Dados abaixo: 
+Nome do contato para realização de testes: 
+Endereço da falha - Rua/Av/Trav:  
+Nº: 
+Complemento (andar, bloco...): 
+Bairro: 
+Cidade: 
+Estado:
+CEP: 
+Ponto de referência:
+Coordenadas Geográficas: 
+Data início do problema: 
+Dificuldade ocorre em local fechado (dentro da casa) ou externo (rua, parque): 
+Informar mensagem de erro (voz ou texto): 
+Data e Hora dos testes realizados no local de reclamação: 
+Encontra-se no local?:
+Selecione as redes em que os testes foram realizados:   2G (   )  3G  (  )  4G  (   )
+Foi testado o chip em outro aparelho? (  )Não (  )Sim. Qual o resultado do teste?
+Há outra linha com a mesma dificuldade na localidade reclamada? 
+Marca e Modelo do aparelho:
+IMSI:
+ICCID:
+Informações adicionais que achar necessário:
+
+	**qualidade da chamada - Interferência / Ruído / Voz Picotada**
+	
+Cliente reclama de Interferência / Ruído / Voz Picotada
+A dificuldade ocorre em Local Específico?
+Preencha os Dados abaixo: 
+Nome do contato para realização de testes: 
+Endereço da falha - Rua/Av/Trav:  
+Nº: 
+Complemento (andar, bloco...): 
+Bairro: 
+Cidade: 
+Estado:
+CEP: 
+Ponto de referência:
+Coordenadas Geográficas: 
+Data início do problema: 
+Dificuldade ocorre em local fechado (dentro da casa) ou externo (rua, parque): 
+Informar mensagem de erro (voz ou texto): 
+Data e Hora dos testes realizados no local de reclamação: 
+Encontra-se no local?:
+Selecione as redes em que os testes foram realizados:   2G (   )  3G  (  )  4G  (   )
+Foi testado o chip em outro aparelho? (  )Não (  )Sim. Qual o resultado do teste?
+Há outra linha com a mesma dificuldade na localidade reclamada? 
+Marca e Modelo do aparelho:
+IMSI:
+ICCID:
+Informações adicionais que achar necessário:	
+
+	**qualidade da chamada - não escuta o interlocutor**
+	
+Cliente reclama que não Escuta o Interlocutor nas ligações. 
+A dificuldade ocorre em Local Específico?
+Preencha os Dados abaixo: 
+Nome do contato para realização de testes: 
+Endereço da falha - Rua/Av/Trav:  
+Nº: 
+Complemento (andar, bloco...): 
+Bairro: 
+Cidade: 
+Estado:
+CEP: 
+Ponto de referência:
+Coordenadas Geográficas: 
+Data início do problema: 
+Dificuldade ocorre em local fechado (dentro da casa) ou externo (rua, parque): 
+Informar mensagem de erro (voz ou texto): 
+Data e Hora dos testes realizados no local de reclamação: 
+Encontra-se no local?:
+Selecione as redes em que os testes foram realizados:   2G (   )  3G  (  )  4G  (   )
+Foi testado o chip em outro aparelho? (  )Não (  )Sim. Qual o resultado do teste?
+Há outra linha com a mesma dificuldade na localidade reclamada? 
+Marca e Modelo do aparelho:
+IMSI:
+ICCID:
+Informações adicionais que achar necessário:	
