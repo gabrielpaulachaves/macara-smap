@@ -10,8 +10,19 @@
    <h1>Máscara de não conecta</h1>
    <form action="post">
     <p>Preencha os dados abaixo</p>
+    <label for="nomenc">Nome do contato para realização de testes: </label>
+    <input type="text" name="nomenc" id="nomenc"><br>
+    <label for="endereconc">Endereço da falha - Rua/Av/Trav:</label>
+    <input type="text" name="endereconc" id="endereconc"><br>
+    <label for="coordenadasnc">Coordenadas Geográficas:</label>
+    <input type="text" name="coordenadasnc" id="coordenadasnc"><br>
+    <label for="datanc">Data início do problema: </label>
+    <input type="text" name="datanc" id="datanc"><br>
+    <p>Dificuldade ocorre em local fechado (dentro da casa) ou externo (rua, parque): </p>
+         <label for="fechadonc">Fechado</label><input type="radio" name="local_especificonc" id="fechadonc">
+         <label for="externonc">Externo</label><input type="radio" name="local_especificonc" id="externonc">
+         <label for="ambosnc">Ambos</label><input type="radio" name="local_especificonc" id="ambosnc"><br>
     
-
     <button class="bTnenviar">Enviar</button>
    </form>
     <script src="/js&css/script.js"></script>    

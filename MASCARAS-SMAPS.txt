@@ -29,14 +29,7 @@ Cliente reclama que não esta conseguindo acessar a Internet.
 A dificuldade ocorre em Local Específico?
 Preencha os Dados abaixo: 
 Nome do contato para realização de testes: 
-Endereço da falha - Rua/Av/Trav:  
-Nº: 
-Complemento (andar, bloco...): 
-Bairro: 
-Cidade: 
-Estado:
-CEP: 
-Ponto de referência:
+Endereço da falha - Rua/Av/Trav:   
 Coordenadas Geográficas: 
 Data início do problema: 
 Dificuldade ocorre em local fechado (dentro da casa) ou externo (rua, parque): 
